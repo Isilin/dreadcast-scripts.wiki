@@ -4,6 +4,7 @@
 
   - [License](https://github.com/Isilin/dreadcast-scripts/wiki/License)
   - [Contribution](https://github.com/Isilin/dreadcast-scripts/wiki/Contribution)
+  - [Code de conduite](https://github.com/Isilin/dreadcast-scripts/wiki/Code-de-conduite)
 
 ---
 
