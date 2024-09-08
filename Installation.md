@@ -13,7 +13,7 @@ _[⤷ Version forum](https://www.dreadcast.net/Forum/2-143372-skins-et-scripts?1
 La méthode classique consiste, une fois votre gestionnaire de scripts installés, à aller piocher dans les scripts que vous trouverez [ICI](https://github.com/Isilin/dreadcast-scripts/wiki/Liste-des-scripts
 ) ou que JD Nasty a pu référencer sur le [forum](https://www.dreadcast.net/Forum/2-143372-skins-et-scripts?1). Vous pourrez également en trouver sur internet, en particulier sur [GreasyFork](https://greasyfork.org/fr) et [OpenUserJS](https://openuserjs.org/), ou même en créant directement un script de votre côté.
 
-En revanche, rien ne vous garantie que le script est compatible, qu'il est à jour avec la dernière version de DreadCast, et qu'il fait bien, et uniquement, ce qu'il dit. **Vous êtes responsable des userscripts que vous installez. Si vous avez un doute ou que vous ne connaissez pas la source, évitez de l'installer.**
+En revanche, rien ne vous garantit que le script est compatible, qu'il est à jour avec la dernière version de DreadCast, et qu'il fait bien, et uniquement, ce qu'il dit. **Vous êtes responsable des userscripts que vous installez. Si vous avez un doute ou que vous ne connaissez pas la source, évitez de l'installer.**
 
 Quoiqu'il en soit, assurez-vous toujours que le userscript que vous installez ne fonctionne que sur le site de Dreadcast.
 
