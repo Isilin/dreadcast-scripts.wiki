@@ -12,13 +12,15 @@
 
 - [Gestionnaires de scripts](https://github.com/Isilin/dreadcast-scripts/wiki/Gestionnaires-de-scripts)
 - [Installation](https://github.com/Isilin/dreadcast-scripts/wiki/Installation)
-- [Explications et listes](https://github.com/Isilin/dreadcast-scripts/wiki/Explications-et-liste)
+- [Liste des scripts](https://github.com/Isilin/dreadcast-scripts/wiki/Liste-des-scripts)
 
   - [Test](https://)
 
 ---
 
 ## Scripts Manager
+
+- [Dreadcast Script Manager](https://github.com/Isilin/dreadcast-scripts/wiki/Dreadcast-Script-Manager)
 
 ---
 

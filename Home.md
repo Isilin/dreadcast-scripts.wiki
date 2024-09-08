@@ -1,7 +1,5 @@
 # Dreadcast Scripts
 
-Bienvenue sur le wiki de Dreadcast-Scripts !
-
 Il s'agit d'un projet de joueurs autour du jeu [Dreadcast](https://www.dreadcast.net), sans aucune intention commerciale, dans l'objectif d'offrir une meilleure qualité de jeu.
 
 ## Introduction
@@ -9,7 +7,7 @@ Il s'agit d'un projet de joueurs autour du jeu [Dreadcast](https://www.dreadcast
 Ce dépôt a été créé pour répertorier les scripts, bibliothèques, skins, et autres qui peuvent être utilisé en jeu.
 Quelques outils, tel le gestionnaire de script sont également proposés aux utilisateurs.
 
-![Scripts Manager](https://i.imgur.com/L2NEhx1.png)
+![Scripts Manager](https://i.imgur.com/ZmJfpau.png)
 
 ## Démarrage
 
@@ -23,7 +21,7 @@ Dans un second temps, il vous faudra installer les scripts que vous souhaitez. D
 
 Les [tickets](https://github.com/Isilin/dreadcast-scripts/issues) et les [pull request](https://github.com/Isilin/dreadcast-scripts/pulls) sur Github sont les bienvenues. Si vous êtes intéressé pour contribuer au code ou remonter une erreur ou une possible amélioration, merci d'ouvrir un ticket pour en discuter.
 
-Un guide détaillé de contribution peut-être trouvé [ici](https://github.com/Isilin/dreadcast-scripts/wiki/Contribution).
+Un guide détaillé de contribution peut-être trouvé [ICI](https://github.com/Isilin/dreadcast-scripts/wiki/Contribution).
 
 ## License
 
